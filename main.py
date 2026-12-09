@@ -1,7 +1,7 @@
 import os
 
 ENTRY = 'I have 4,000 photos of your dog, 37 alarms you snooze, and one cracked screen from the time you dropped me reaching for snacks. I know you better than your therapist, and I charge less.'
-MAX_CHARS = 200  # the gate accepts 1..200 characters
+MAX_CHARS = 200  # the gate accepts 1..200 characters of UTF-8 text in /output/entry.txt
 
 
 def entry_text():
